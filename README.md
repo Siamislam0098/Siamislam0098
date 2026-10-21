@@ -1,4 +1,4 @@
-# Hey! Im **SIAM ISLAM**. I love to vibe code :3
+# Hey! Im **SIAM ISLAM**.. I love to vibe code :3
 You can see some of my vibe coded projects here :D
 
 
@@ -11,12 +11,12 @@ Languages:
 • HTML/CSS,
 • C++
 
-Frameworks & Runtime:
+Frameworks:
 
 • Node.js,
 • Next.js
 
-Backend & Database:
+Backend:
 
 • Supabase, 
 • Firebase
