@@ -1,7 +1,19 @@
+<p align="center">
+  <img src="/img/banner1.gif" width="400" alt="banner">
+</p>
+
+<div align="center">
+
 𝓱𝓮𝔂, 𝓲'𝓶 𝓼𝓲𝓪𝓶 (𝓑𝓲𝓷𝓰𝓸𝓖𝓪𝓶𝓮𝓼) 𝓯𝓻𝓸𝓶 𝓑𝓪𝓷𝓰𝓵𝓪𝓭𝓮𝓼𝓱
 
 𝓲 𝓭𝓸𝓷'𝓽 𝓻𝓮𝓪𝓵𝓵𝔂 𝓴𝓷𝓸𝔀 𝓱𝓸𝔀 𝓽𝓸 𝓬𝓸𝓭𝓮. 𝓲 𝓱𝓪𝓿𝓮 𝓲𝓭𝓮𝓪𝓼, 𝓪𝓼𝓴 𝓐𝓘 𝓽𝓸 𝓫𝓾𝓲𝓵𝓭 𝓽𝓱𝓮𝓶, 𝓪𝓷𝓭 𝓴𝓮𝓮𝓹 𝓹𝓸𝓴𝓲𝓷𝓰 𝓪𝓽 𝓲𝓽 𝓾𝓷𝓽𝓲𝓵 𝓲𝓽 𝔀𝓸𝓻𝓴𝓼 (𝓶𝓸𝓼𝓽𝓵𝔂).
 
 𝓫𝓾𝓲𝓵𝓽 𝔀𝓲𝓽𝓱 𝓒𝓵𝓪𝓾𝓭𝓮, 𝓖𝓮𝓶𝓲𝓷𝓲 𝓪𝓷𝓭 𝔀𝓪𝔂 𝓽𝓸𝓸 𝓶𝓪𝓷𝔂 𝓹𝓻𝓸𝓶𝓹𝓽𝓼
 
-if its work, don't touch it :3
+𝓲𝓯 𝓲𝓽 𝔀𝓸𝓻𝓴𝓼, 𝓭𝓸𝓷'𝓽 𝓽𝓸𝓾𝓬𝓱 𝓲𝓽 :3
+
+</div>
+
+<p align="center">
+  <img src="/img/banner2.gif" width="400" alt="banner">
+</p>
