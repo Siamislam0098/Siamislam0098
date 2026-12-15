@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=8338EC&center=true&vCenter=true&width=700&height=40&lines=yes+it's+vibe+coded;no+i'm+not+hiding+it+%3A3" alt="yes it's vibe coded, no i'm not hiding it">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=8338EC&center=true&vCenter=true&width=700&height=40&lines=yes+it's+vibe+coded;if+it's+work+dont+touch+it+%3A3" alt="yes it's vibe coded, if it's work don't touch it">
 </p>
 
 <p align="center">
