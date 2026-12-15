@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:a1c4fd&height=240&section=header&text=hey%20i%27m%20siam&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BingoGames%20%7C%20Bangladesh&descSize=20&descAlignY=58" alt="hey i'm siam, BingoGames from Bangladesh">
-</p>
-
-<p align="center">
-  <img src="banner.gif" width="400" alt="banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:a1c4fd&height=240&section=header&text=hey%20i%27m%20siam&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BingoGames%20%7C%20Bangladesh&descSize=20&descAlignY=58" alt="hey! i'm Siam Islam, Aka BingoGames">
 </p>
 
 <p align="center">
@@ -19,9 +15,6 @@
 </p>
 
 <p align="center">
-  <img src="banner.gif" width="400" alt="banner">
+  <img src="/img/banner1.gif" width="400" alt="banner">
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a1c4fd,100:4facfe&height=140&section=footer&reversal=true" alt="">
-</p>
