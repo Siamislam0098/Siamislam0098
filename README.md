@@ -1,19 +1,27 @@
 <p align="center">
-  <img src="/img/banner1.gif" width="400" alt="banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:a1c4fd&height=240&section=header&text=hey%20i%27m%20siam&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BingoGames%20%7C%20Bangladesh&descSize=20&descAlignY=58" alt="hey i'm siam, BingoGames from Bangladesh">
 </p>
 
-<div align="center">
-
-𝓱𝓮𝔂, 𝓲'𝓶 𝓼𝓲𝓪𝓶 (𝓑𝓲𝓷𝓰𝓸𝓖𝓪𝓶𝓮𝓼) 𝓯𝓻𝓸𝓶 𝓑𝓪𝓷𝓰𝓵𝓪𝓭𝓮𝓼𝓱
-
-𝓲 𝓭𝓸𝓷'𝓽 𝓻𝓮𝓪𝓵𝓵𝔂 𝓴𝓷𝓸𝔀 𝓱𝓸𝔀 𝓽𝓸 𝓬𝓸𝓭𝓮. 𝓲 𝓱𝓪𝓿𝓮 𝓲𝓭𝓮𝓪𝓼, 𝓪𝓼𝓴 𝓐𝓘 𝓽𝓸 𝓫𝓾𝓲𝓵𝓭 𝓽𝓱𝓮𝓶, 𝓪𝓷𝓭 𝓴𝓮𝓮𝓹 𝓹𝓸𝓴𝓲𝓷𝓰 𝓪𝓽 𝓲𝓽 𝓾𝓷𝓽𝓲𝓵 𝓲𝓽 𝔀𝓸𝓻𝓴𝓼 (𝓶𝓸𝓼𝓽𝓵𝔂).
-
-𝓫𝓾𝓲𝓵𝓽 𝔀𝓲𝓽𝓱 𝓒𝓵𝓪𝓾𝓭𝓮, 𝓖𝓮𝓶𝓲𝓷𝓲 𝓪𝓷𝓭 𝔀𝓪𝔂 𝓽𝓸𝓸 𝓶𝓪𝓷𝔂 𝓹𝓻𝓸𝓶𝓹𝓽𝓼
-
-𝓲𝓯 𝓲𝓽 𝔀𝓸𝓻𝓴𝓼, 𝓭𝓸𝓷'𝓽 𝓽𝓸𝓾𝓬𝓱 𝓲𝓽 :3
-
-</div>
+<p align="center">
+  <img src="banner.gif" width="400" alt="banner">
+</p>
 
 <p align="center">
-  <img src="/img/banner2.gif" width="400" alt="banner">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=F72585&center=true&vCenter=true&width=700&height=40&lines=i+don't+really+know+how+to+code;i+have+ideas%2C+ask+AI+to+build+them;and+keep+poking+at+it+until+it+works+%28mostly%29" alt="i don't really know how to code">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=3A86FF&center=true&vCenter=true&width=700&height=40&lines=built+with+Claude%2C+Gemini+and+way+too+many+prompts" alt="built with Claude, Gemini and way too many prompts">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=8338EC&center=true&vCenter=true&width=700&height=40&lines=yes+it's+vibe+coded;no+i'm+not+hiding+it+%3A3" alt="yes it's vibe coded, no i'm not hiding it">
+</p>
+
+<p align="center">
+  <img src="banner.gif" width="400" alt="banner">
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a1c4fd,100:4facfe&height=140&section=footer&reversal=true" alt="">
 </p>
