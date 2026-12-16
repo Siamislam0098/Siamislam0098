@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:a1c4fd&height=240&section=header&text=hey%20i%27m%20siam&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BingoGames%20%7C%20Bangladesh&descSize=20&descAlignY=58" alt="hey i'm siam, BingoGames from Bangladesh">
+  <img src="/img/banner2.gif" width="400" alt="banner">
 </p>
 
 <p align="center">
