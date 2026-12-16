@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="/img/banner2.gif" width="400" alt="banner">
+  <img src="/img/banner2.gif" width="600" alt="banner2">
 </p>
 
 <p align="center">
@@ -7,5 +7,5 @@
 </p>
 
 <p align="center">
-  <img src="/img/banner1.gif" width="400" alt="banner">
+  <img src="/img/banner1.gif" width="600" alt="banner1">
 </p>
